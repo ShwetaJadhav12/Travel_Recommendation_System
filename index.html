@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Travel Planner Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+    <div class="logo">Travel Planner</div>
+    <ul class="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#dashboard" class="nav-link">Dashboard</a></li>
+        <li><a href="#analytics" class="nav-link">Analytics</a></li>
+                <li><a href="#metrics" class="nav-link">Metrics</a></li>
+
+    </ul>
+</nav>
+
+<!-- Home Section -->
+<section id="home" class="section home-section">
+    <div class="home-content">
+        <h1>Explore Your Next Adventure!</h1>
+        <p>Plan trips, predict costs & duration, and analyze traveler trends all in one dashboard.</p>
+        <a href="#dashboard" class="btn-primary">Go to Dashboard</a>
+    </div>
+</section>
+
+<!-- Dashboard Section -->
+<section id="dashboard" class="section dashboard-section">
+    <h2>Dashboard & Recommendations</h2>
+    <div class="cards-container">
+        <div class="card" onclick="openModal('recommendModal')">
+            <h3>Destination Recommendation</h3>
+            <p>Get top destinations for your profile and budget.</p>
+        </div>
+        <div class="card" onclick="openModal('costModal')">
+            <h3>Trip Cost Prediction</h3>
+            <p>Estimate the total trip cost for selected options.</p>
+        </div>
+        <div class="card" onclick="openModal('durationModal')">
+            <h3>Trip Duration Prediction</h3>
+            <p>Predict how long your trip will last based on choices.</p>
+        </div>
+        <div class="card" onclick="openModal('choiceModal')">
+            <h3>Accommodation & Transport</h3>
+            <p>Get recommended accommodation and transport type.</p>
+        </div>
+        <div class="card" onclick="openModal('clusterModal')">
+            <h3>Traveler Cluster</h3>
+            <p>Discover which traveler cluster you belong to.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ================= ANALYTICS TAB ================= -->
+<section id="analytics" class="section analytics-section">
+  <h2>📊 Travel Analytics Dashboard</h2>
+
+  <!-- ================= OLAP CONTROLS =================
+  <div class="olap-controls">
+    <label>Dimension 1:</label>
+    <select id="dimension1">
+      <option value="Destination">Destination</option>
+      <option value="Traveler Nationality">Nationality</option>
+      <option value="Traveler Gender">Gender</option>
+      <option value="Accommodation Type">Accommodation Type</option>
+      <option value="Transportation Type">Transportation Type</option>
+    </select>
+
+    <label>Measure:</label>
+    <select id="measure">
+      <option value="Total_Budget">Total Budget</option>
+      <option value="Duration (Days)">Duration</option>
+    </select>
+
+    <button id="applyOLAP" class="btn">Apply OLAP</button>
+    <button id="rollUp" class="btn secondary">⬆️ Roll Up</button>
+    <button id="drillDown" class="btn secondary">⬇️ Drill Down</button>
+  </div> -->
+
+  <!-- ================= SUMMARY CARDS ================= -->
+  <div class="summary-cards">
+    <div class="summary-card"><h3>Total Trips</h3><p id="totalTrips">--</p></div>
+    <div class="summary-card"><h3>Average Budget</h3><p id="avgBudget">--</p></div>
+    <div class="summary-card"><h3>Average Duration</h3><p id="avgDuration">--</p></div>
+    <div class="summary-card"><h3>Unique Destinations</h3><p id="totalDestinations">--</p></div>
+    <div class="summary-card"><h3>Popular Destination</h3><p id="popularDestination">--</p></div>
+  </div>
+
+  <!-- ================= CHARTS SECTION ================= -->
+  <div class="charts-grid">
+    <div class="chart-box"><h3>Top 10 Destinations by Average Budget</h3><canvas id="budgetDestinationChart"></canvas></div>
+    <div class="chart-box"><h3>Average Duration by Gender</h3><canvas id="budgetGenderChart"></canvas></div>
+    <!-- <div class="chart-box"><h3>Average Budget by Accommodation Type</h3><canvas id="durationAccommodationChart"></canvas></div> -->
+    <div class="chart-box"><h3>Usage Count by Transportation Type</h3><canvas id="budgetTransportChart"></canvas></div>
+    <div class="chart-box"><h3>Count by Traveler Nationality</h3><canvas id="budgetNationalityChart"></canvas></div>
+    <!-- <div class="chart-box"><h3>Average Duration by Destination</h3><canvas id="durationDestinationChart"></canvas></div> -->
+    <div class="chart-box"><h3>Budget Distribution Histogram</h3><canvas id="budgetDistributionChart"></canvas></div>
+    <div class="chart-box"><h3>Transportation Type Share (Pie)</h3><canvas id="transportShareChart"></canvas></div>
+    <div class="chart-box"><h3>Accommodation Type Share (Doughnut)</h3><canvas id="accommodationShareChart"></canvas></div>
+    <div class="chart-box"><h3>Budget vs Duration (Scatter Plot)</h3><canvas id="budgetDurationChart"></canvas></div>
+  </div>
+</section>
+
+
+
+<!-- Metrics Section -->
+<section id="metrics" class="section metrics-section">
+    <h2>Model Performance Metrics</h2>
+    <div id="metricsCards" class="cards-container">
+        <div class="card" onclick="openMetricsModal('Destination Recommendation Model')">
+            <h3>Destination Model</h3>
+        </div>
+        <div class="card" onclick="openMetricsModal('Trip Cost Prediction Model')">
+            <h3>Cost Model</h3>
+        </div>
+        <div class="card" onclick="openMetricsModal('Trip Duration Prediction Model')">
+            <h3>Duration Model</h3>
+        </div>
+        <div class="card" onclick="openMetricsModal('Accommodation & Transport Model')">
+            <h3>Choice Model</h3>
+        </div>
+        <div class="card" onclick="openMetricsModal('Traveler Clustering Model')">
+            <h3>Cluster Model</h3>
+        </div>
+    </div>
+</section>
+
+<!-- Metrics Modal -->
+<div id="metricsModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('metricsModal')">&times;</span>
+        <h3 id="metricsTitle">Model Metrics</h3>
+        <div id="metricsDetails"></div>
+        <canvas id="metricsChart"></canvas>
+    </div>
+</div>
+
+
+
+<!-- Modals for all models -->
+
+<!-- Destination Recommendation Modal -->
+<div id="recommendModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('recommendModal')">&times;</span>
+        <h3>Destination Recommendation</h3>
+        <form id="recommendForm">
+            <input type="number" id="age" placeholder="Age" required>
+            <select id="gender">
+                <option value="">Select Gender</option>
+                <option>Male</option><option>Female</option><option>Other</option>
+            </select>
+            <select id="nationality" placeholder="Nationality"><option>Loading...</option></select>
+            <input type="number" id="duration" placeholder="Trip Duration (days)" required>
+            <input type="number" id="budget" placeholder="Budget (USD)" required>
+            <button type="submit">Get Recommendations</button>
+        </form>
+        <div class="results" id="destListContainer" style="display:none;">
+            <h4>Recommended Destinations:</h4>
+            <ul id="destList"></ul>
+        </div>
+    </div>
+</div>
+
+<!-- Trip Cost Prediction Modal -->
+<div id="costModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('costModal')">&times;</span>
+    <h3>Trip Cost Prediction</h3>
+
+    <form id="costForm">
+      <!-- Destination (Dropdown) -->
+      <select id="cost_destination" required>
+        <option value="">Select Destination</option>
+        <!-- Dynamically loaded options go here -->
+      </select>
+
+      <!-- Duration (Number Input) -->
+      <input
+        type="number"
+        id="cost_duration"
+        placeholder="Enter trip duration (in days)"
+        required
+      />
+
+      <!-- Age -->
+      <input
+        type="number"
+        id="cost_age"
+        placeholder="Enter your age"
+        required
+      />
+
+      <!-- Gender -->
+      <select id="cost_gender" required>
+        <option value="">Select Gender</option>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Other</option>
+      </select>
+
+      <!-- Nationality (Dropdown) -->
+      <select id="cost_nationality" required>
+        <option value="">Select Nationality</option>
+        <!-- Dynamically loaded options go here -->
+      </select>
+
+      <!-- Accommodation Type -->
+      <input
+        type="text"
+        id="accommodation_type"
+        placeholder="Enter accommodation type (e.g., Hotel, Hostel, Airbnb)"
+        required
+      />
+
+      <!-- Transportation Type -->
+      <input
+        type="text"
+        id="transportation_type"
+        placeholder="Enter transportation type (e.g., Flight, Train, Bus)"
+        required
+      />
+
+      <button type="submit">Predict Cost</button>
+    </form>
+
+    <!-- Prediction Result -->
+    <div class="results" id="cost_result" style="display:none;">
+      <h4>Predicted Trip Cost:</h4>
+      <p id="predicted_cost"></p>
+    </div>
+  </div>
+</div>
+
+
+<!-- Trip Duration Prediction Modal -->
+<div id="durationModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('durationModal')">&times;</span>
+        <h3>Trip Duration Prediction</h3>
+        <form id="durationForm">
+            <select id="dur_destination"><option>Loading...</option></select>
+            <input type="number" id="dur_age" placeholder="Age" required>
+            <select id="dur_gender">
+                <option value="">Select Gender</option>
+                <option>Male</option><option>Female</option><option>Other</option>
+            </select>
+            <select id="dur_nationality"><option>Loading...</option></select>
+            <input type="text" id="dur_accom_type" placeholder="Accommodation Type" required>
+            <input type="text" id="dur_trans_type" placeholder="Transportation Type" required>
+            <input type="number" id="dur_budget" placeholder="Budget (USD)" required>
+            <button type="submit">Predict Duration</button>
+        </form>
+        <div class="results" id="duration_result" style="display:none;">
+            <h4>Predicted Duration:</h4>
+            <p id="predicted_duration"></p>
+        </div>
+    </div>
+</div>
+
+<!-- Accommodation & Transport Modal -->
+<div id="choiceModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('choiceModal')">&times;</span>
+        <h3>Accommodation & Transport</h3>
+        <form id="choiceForm">
+            <input type="number" id="choice_age" placeholder="Age" required>
+            <select id="choice_gender"><option>Select Gender</option><option>Male</option><option>Female</option><option>Other</option></select>
+            <select id="choice_nationality"><option>Loading...</option></select>
+            <select id="choice_destination"><option>Loading...</option></select>
+            <input type="number" id="choice_duration" placeholder="Duration (Days)" required>
+            <input type="number" id="choice_budget" placeholder="Budget (USD)" required>
+            <button type="submit">Predict Choice</button>
+        </form>
+        <div class="results" id="choice_result" style="display:none;">
+            <h4>Predicted Accommodation & Transport:</h4>
+            <p id="predicted_choice"></p>
+        </div>
+    </div>
+</div>
+
+<!-- Traveler Cluster Modal -->
+<div id="clusterModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('clusterModal')">&times;</span>
+        <h3>Traveler Cluster</h3>
+        <form id="clusterForm">
+            <input type="number" id="cluster_age" placeholder="Age" required>
+            <input type="number" id="cluster_duration" placeholder="Duration (Days)" required>
+            <input type="number" id="cluster_budget" placeholder="Budget (USD)" required>
+            <button type="submit">Get Cluster</button>
+        </form>
+        <div class="results" id="cluster_result" style="display:none;">
+            <h4>Traveler Cluster:</h4>
+            <p id="predicted_cluster"></p>
+        </div>
+    </div>
+</div>
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-left">
+      <h3>🌍 Travel Planner</h3>
+      <p>Plan smarter, travel better! Analyze destinations, predict budgets, and explore insights with AI-powered analytics.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#home">🏠 Home</a></li>
+        <li><a href="#dashboard">📋 Dashboard</a></li>
+        <li><a href="#analytics">📊 Analytics</a></li>
+        <li><a href="#metrics">📈 Metrics</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact</h4>
+      <p>Email: <a href="mailto:support@travelplanner.com">support@travelplanner.com</a></p>
+      <div class="social-icons">
+        <a href="#" aria-label="Twitter" tabindex="0">🐦</a>
+        <a href="#" aria-label="LinkedIn" tabindex="0">💼</a>
+        <a href="#" aria-label="Instagram" tabindex="0">📸</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Travel Planner Dashboard | Built with ❤️ for Smarter Travel</p>
+  </div>
+</footer>
+
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</body>
+</html>

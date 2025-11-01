@@ -1,0 +1,501 @@
+Trip ID,Destination,Start Date,End Date,Duration (Days),Traveler Name,Traveler Age,Traveler Gender,Traveler Nationality,Accommodation Type,Accommodation Cost (USD),Transportation Type,Transportation Cost (USD)
+T0001,New York,30-09-2020,06-10-2020,6,Traveler_1,19,Other,Australian,Hostel,1499.3,Cruise,176.06
+T0002,Singapore,14-06-2020,20-06-2020,6,Traveler_2,20,Male,British,Guesthouse,1243.84,Cruise,338.31
+T0003,Rome,10-08-2024,17-08-2024,7,Traveler_3,44,Male,German,Hotel,1541.73,Train,1062.3
+T0004,Sydney,10-10-2021,14-10-2021,4,Traveler_4,35,Male,Japanese,Hotel,821.86,Car,1278.87
+T0005,Toronto,06-01-2024,10-01-2024,4,Traveler_5,34,Male,German,Resort,249.72,Car,1252.64
+T0006,Toronto,25-11-2025,29-11-2025,4,Traveler_6,41,Other,Japanese,Hotel,1356.4,Car,1478.57
+T0007,London,01-02-2023,14-02-2023,13,Traveler_7,24,Female,Australian,Airbnb,409.04,Car,353.79
+T0008,Dubai,31-10-2024,13-11-2024,13,Traveler_8,62,Other,British,Hostel,1114.87,Train,286.93
+T0009,Singapore,18-06-2020,01-07-2020,13,Traveler_9,35,Other,Thai,Airbnb,1701.42,Plane,382.12
+T0010,Paris,29-09-2018,05-10-2018,6,Traveler_10,38,Female,Australian,Guesthouse,1765.1,Car,358.31
+T0011,Bangkok,09-08-2019,16-08-2019,7,Traveler_11,43,Other,German,Hostel,568.59,Cruise,831.52
+T0012,Toronto,22-01-2022,28-01-2022,6,Traveler_12,45,Other,French,Hostel,1068.1,Plane,1145.88
+T0013,New York,19-08-2025,28-08-2025,9,Traveler_13,27,Other,Indian,Guesthouse,220.7,Bus,914.04
+T0014,Bangkok,17-02-2018,02-03-2018,13,Traveler_14,51,Female,Thai,Hotel,1395.25,Cruise,1138.77
+T0015,Sydney,10-10-2019,20-10-2019,10,Traveler_15,25,Female,French,Hotel,1912.25,Car,1459.24
+T0016,Tokyo,02-03-2025,13-03-2025,11,Traveler_16,50,Male,Australian,Guesthouse,477.93,Car,1155.64
+T0017,Rome,20-08-2021,30-08-2021,10,Traveler_17,51,Male,Singaporean,Hotel,312.55,Car,1324.15
+T0018,Dubai,12-05-2024,16-05-2024,4,Traveler_18,33,Male,Japanese,Hotel,1490.62,Plane,1468.08
+T0019,Rome,01-03-2024,06-03-2024,5,Traveler_19,26,Male,German,Airbnb,1102.58,Cruise,663.55
+T0020,London,30-12-2025,06-01-2026,7,Traveler_20,52,Other,Japanese,Resort,1990.78,Car,685.25
+T0021,Rome,09-07-2020,13-07-2020,4,Traveler_21,46,Male,Japanese,Airbnb,139.97,Cruise,383.67
+T0022,London,26-07-2020,30-07-2020,4,Traveler_22,18,Male,American,Hotel,1733.31,Plane,795.53
+T0023,Dubai,18-01-2024,23-01-2024,5,Traveler_23,60,Female,Japanese,Guesthouse,1194.8,Train,1187.7
+T0024,Singapore,23-05-2025,01-06-2025,9,Traveler_24,30,Male,British,Airbnb,904.8,Bus,1302.56
+T0025,Paris,06-09-2018,15-09-2018,9,Traveler_25,61,Other,British,Airbnb,1621.13,Plane,410.55
+T0026,London,25-09-2022,30-09-2022,5,Traveler_26,52,Female,Indian,Airbnb,978.99,Plane,692.54
+T0027,Rome,02-03-2018,06-03-2018,4,Traveler_27,24,Male,Thai,Hostel,415.99,Bus,747.97
+T0028,Singapore,09-01-2018,18-01-2018,9,Traveler_28,21,Male,French,Airbnb,1860.38,Bus,463.61
+T0029,Rome,27-09-2019,03-10-2019,6,Traveler_29,60,Other,German,Airbnb,513.63,Plane,889.81
+T0030,Rome,23-08-2018,26-08-2018,3,Traveler_30,21,Other,Canadian,Guesthouse,1005.9,Cruise,278.28
+T0031,Rome,03-09-2024,07-09-2024,4,Traveler_31,23,Male,British,Hostel,867.17,Cruise,407.01
+T0032,Toronto,14-09-2022,27-09-2022,13,Traveler_32,20,Other,British,Guesthouse,1173.93,Car,1405.32
+T0033,London,04-09-2020,11-09-2020,7,Traveler_33,60,Other,Canadian,Resort,348.67,Car,712.98
+T0034,New York,25-04-2024,29-04-2024,4,Traveler_34,18,Female,Singaporean,Hotel,1121.51,Cruise,434.54
+T0035,Sydney,13-03-2021,18-03-2021,5,Traveler_35,22,Male,Canadian,Resort,1684.12,Car,936.93
+T0036,Rome,11-05-2021,24-05-2021,13,Traveler_36,18,Other,Thai,Hotel,1883.97,Train,433.48
+T0037,New York,20-01-2021,27-01-2021,7,Traveler_37,65,Other,Indian,Guesthouse,500.2,Car,345.22
+T0038,Dubai,28-07-2018,01-08-2018,4,Traveler_38,50,Female,Australian,Resort,1675.76,Plane,55.14
+T0039,Tokyo,15-12-2022,26-12-2022,11,Traveler_39,58,Female,Indian,Resort,1165.72,Plane,159.1
+T0040,Tokyo,13-07-2024,24-07-2024,11,Traveler_40,52,Male,Canadian,Hostel,916.59,Plane,496.97
+T0041,Paris,24-06-2025,28-06-2025,4,Traveler_41,40,Male,Japanese,Airbnb,1582.22,Bus,1462.06
+T0042,Tokyo,16-08-2022,19-08-2022,3,Traveler_42,33,Male,Indian,Hostel,1499.47,Car,1184.46
+T0043,Singapore,28-12-2020,02-01-2021,5,Traveler_43,60,Other,Japanese,Hotel,826.83,Plane,1294.96
+T0044,London,04-06-2021,19-06-2021,15,Traveler_44,30,Female,Canadian,Hostel,523.55,Train,627.78
+T0045,Dubai,12-03-2025,23-03-2025,11,Traveler_45,22,Female,Canadian,Resort,1391.08,Cruise,530.17
+T0046,Paris,06-07-2024,13-07-2024,7,Traveler_46,25,Female,Indian,Hotel,305.96,Bus,551.25
+T0047,Sydney,19-04-2019,28-04-2019,9,Traveler_47,45,Other,Thai,Guesthouse,461.15,Plane,1077.74
+T0048,Paris,31-01-2022,09-02-2022,9,Traveler_48,51,Other,Japanese,Hotel,1902.86,Car,953.58
+T0049,New York,20-06-2021,03-07-2021,13,Traveler_49,64,Female,Thai,Resort,719.75,Car,853.9
+T0050,London,06-08-2025,20-08-2025,14,Traveler_50,44,Other,French,Hostel,1269.48,Car,638.81
+T0051,Paris,27-10-2022,11-11-2022,15,Traveler_51,37,Female,Japanese,Guesthouse,1252.66,Car,724.23
+T0052,Bangkok,23-04-2023,08-05-2023,15,Traveler_52,61,Male,Thai,Hostel,1351.82,Car,797.41
+T0053,Toronto,18-07-2025,25-07-2025,7,Traveler_53,39,Male,Japanese,Hostel,1632.47,Train,85.42
+T0054,London,09-02-2023,18-02-2023,9,Traveler_54,48,Other,British,Guesthouse,469.43,Bus,766.85
+T0055,London,13-03-2019,28-03-2019,15,Traveler_55,27,Other,American,Resort,515.8,Cruise,723.6
+T0056,Rome,01-07-2019,16-07-2019,15,Traveler_56,33,Male,German,Resort,1368.4,Cruise,913.41
+T0057,Bangkok,14-10-2022,25-10-2022,11,Traveler_57,57,Other,Thai,Resort,1804.7,Bus,702.6
+T0058,London,08-06-2023,21-06-2023,13,Traveler_58,58,Female,Thai,Hostel,621.74,Plane,1084.64
+T0059,London,22-01-2024,26-01-2024,4,Traveler_59,35,Female,Canadian,Hostel,386.58,Bus,1056.23
+T0060,London,17-09-2021,28-09-2021,11,Traveler_60,22,Female,French,Resort,889.97,Train,1257.69
+T0061,Singapore,16-06-2024,25-06-2024,9,Traveler_61,55,Other,American,Resort,111.2,Car,482.99
+T0062,Singapore,06-10-2024,12-10-2024,6,Traveler_62,44,Other,Thai,Resort,516.9,Bus,754.18
+T0063,Singapore,08-11-2019,18-11-2019,10,Traveler_63,39,Other,French,Hostel,1963.37,Cruise,89.1
+T0064,Singapore,10-12-2018,23-12-2018,13,Traveler_64,55,Other,American,Resort,357.83,Bus,313.51
+T0065,Dubai,06-02-2023,14-02-2023,8,Traveler_65,42,Female,Japanese,Airbnb,1546.34,Bus,453.47
+T0066,Singapore,21-03-2018,04-04-2018,14,Traveler_66,34,Male,German,Guesthouse,198.96,Car,375.12
+T0067,New York,09-10-2020,15-10-2020,6,Traveler_67,59,Male,American,Hotel,1280.54,Train,233.02
+T0068,New York,05-11-2025,12-11-2025,7,Traveler_68,54,Male,German,Airbnb,418.8,Cruise,1447.42
+T0069,New York,28-06-2024,01-07-2024,3,Traveler_69,28,Female,British,Airbnb,1194.01,Bus,625.15
+T0070,London,22-02-2019,08-03-2019,14,Traveler_70,22,Other,Japanese,Airbnb,1715.56,Cruise,1218.02
+T0071,Toronto,21-10-2022,03-11-2022,13,Traveler_71,20,Female,Thai,Airbnb,231.02,Car,68.35
+T0072,Singapore,23-01-2022,05-02-2022,13,Traveler_72,49,Male,French,Resort,1443.89,Bus,305.4
+T0073,Rome,14-01-2024,29-01-2024,15,Traveler_73,59,Female,Singaporean,Resort,983.26,Cruise,439.17
+T0074,London,25-09-2020,10-10-2020,15,Traveler_74,23,Female,German,Resort,1182.71,Bus,537.78
+T0075,Bangkok,18-05-2020,26-05-2020,8,Traveler_75,38,Male,German,Airbnb,746.64,Cruise,1066.72
+T0076,Dubai,22-02-2020,26-02-2020,4,Traveler_76,53,Male,Thai,Hostel,1468.14,Bus,855.01
+T0077,London,10-01-2023,25-01-2023,15,Traveler_77,62,Female,German,Hotel,276.8,Train,636.38
+T0078,London,20-02-2022,02-03-2022,10,Traveler_78,37,Other,Singaporean,Guesthouse,1108.75,Bus,1495.12
+T0079,Rome,14-01-2021,21-01-2021,7,Traveler_79,39,Female,German,Airbnb,538.02,Train,507.54
+T0080,Rome,05-06-2020,19-06-2020,14,Traveler_80,62,Male,Japanese,Resort,625.35,Cruise,1466.08
+T0081,Rome,06-03-2020,13-03-2020,7,Traveler_81,56,Female,British,Hostel,785.67,Car,70.52
+T0082,Rome,12-08-2018,23-08-2018,11,Traveler_82,26,Female,American,Airbnb,1425.09,Train,974.91
+T0083,Bangkok,10-03-2021,20-03-2021,10,Traveler_83,24,Male,Singaporean,Resort,936.89,Train,1449.97
+T0084,Dubai,30-06-2022,10-07-2022,10,Traveler_84,48,Male,British,Hotel,1196.34,Plane,270
+T0085,Toronto,01-05-2019,12-05-2019,11,Traveler_85,37,Male,Japanese,Resort,1252,Cruise,377.25
+T0086,Rome,02-05-2021,14-05-2021,12,Traveler_86,42,Female,German,Resort,680.22,Cruise,137.33
+T0087,New York,19-12-2020,01-01-2021,13,Traveler_87,31,Other,Japanese,Hotel,398.41,Train,850.39
+T0088,Tokyo,24-09-2025,06-10-2025,12,Traveler_88,18,Female,German,Resort,653.39,Train,467.75
+T0089,Dubai,16-09-2025,22-09-2025,6,Traveler_89,62,Female,British,Airbnb,1596.87,Cruise,1008.72
+T0090,London,09-07-2020,22-07-2020,13,Traveler_90,45,Male,Thai,Hostel,1825.98,Train,153.54
+T0091,Tokyo,28-03-2021,07-04-2021,10,Traveler_91,37,Other,Singaporean,Hotel,990.53,Car,1064.61
+T0092,Dubai,29-11-2022,03-12-2022,4,Traveler_92,50,Other,German,Guesthouse,175.74,Bus,1115.07
+T0093,Toronto,26-07-2020,08-08-2020,13,Traveler_93,34,Male,British,Guesthouse,1215.53,Plane,1499.38
+T0094,Dubai,12-04-2023,23-04-2023,11,Traveler_94,54,Male,Indian,Resort,1840.54,Train,1495.57
+T0095,Singapore,10-04-2023,18-04-2023,8,Traveler_95,58,Female,British,Resort,733.29,Plane,1293.71
+T0096,Sydney,26-03-2021,08-04-2021,13,Traveler_96,44,Other,German,Resort,1645.78,Cruise,103.21
+T0097,New York,20-04-2019,05-05-2019,15,Traveler_97,38,Female,Canadian,Resort,1743.33,Plane,1003.61
+T0098,Rome,08-02-2020,19-02-2020,11,Traveler_98,47,Female,American,Airbnb,1283,Bus,956.84
+T0099,Paris,21-06-2019,28-06-2019,7,Traveler_99,31,Female,Thai,Resort,1773.61,Bus,226.07
+T0100,Toronto,26-06-2021,07-07-2021,11,Traveler_100,33,Other,Indian,Hotel,1149.28,Plane,375.82
+T0101,New York,04-08-2023,18-08-2023,14,Traveler_101,47,Male,Indian,Airbnb,1066.86,Car,652.46
+T0102,Bangkok,07-03-2024,12-03-2024,5,Traveler_102,48,Male,German,Resort,462.16,Cruise,786.95
+T0103,Tokyo,24-10-2021,08-11-2021,15,Traveler_103,22,Female,French,Guesthouse,607.63,Plane,460.12
+T0104,Dubai,01-09-2019,11-09-2019,10,Traveler_104,55,Other,German,Guesthouse,1020.25,Car,850.28
+T0105,Rome,12-02-2020,26-02-2020,14,Traveler_105,42,Female,Canadian,Hostel,1186.42,Train,1291.22
+T0106,Singapore,28-11-2025,13-12-2025,15,Traveler_106,20,Female,German,Resort,833.55,Train,768.23
+T0107,Paris,21-09-2021,25-09-2021,4,Traveler_107,26,Other,Singaporean,Resort,289.45,Bus,72.25
+T0108,Tokyo,03-11-2018,13-11-2018,10,Traveler_108,44,Other,Indian,Airbnb,743.27,Bus,992.26
+T0109,Sydney,21-07-2021,03-08-2021,13,Traveler_109,61,Other,French,Resort,1757.53,Plane,945.32
+T0110,London,20-07-2020,03-08-2020,14,Traveler_110,58,Other,Australian,Hotel,924.55,Plane,1152.54
+T0111,New York,29-04-2018,02-05-2018,3,Traveler_111,46,Male,Australian,Airbnb,1612.67,Car,569.77
+T0112,Singapore,15-08-2022,27-08-2022,12,Traveler_112,27,Male,Thai,Hostel,422.97,Plane,933.76
+T0113,Singapore,01-08-2023,13-08-2023,12,Traveler_113,57,Other,Japanese,Hostel,541.16,Car,716.38
+T0114,Paris,10-10-2019,14-10-2019,4,Traveler_114,47,Female,Thai,Resort,1895.95,Cruise,483.77
+T0115,Singapore,22-05-2021,28-05-2021,6,Traveler_115,62,Female,German,Resort,1721.34,Plane,393.95
+T0116,Toronto,04-11-2025,11-11-2025,7,Traveler_116,40,Other,Australian,Hotel,1958.09,Bus,448
+T0117,Toronto,19-10-2024,02-11-2024,14,Traveler_117,61,Other,American,Resort,1682.39,Car,1174.82
+T0118,London,20-02-2025,26-02-2025,6,Traveler_118,56,Female,Japanese,Guesthouse,576.19,Train,960.96
+T0119,Paris,01-07-2024,09-07-2024,8,Traveler_119,37,Female,American,Hostel,271.25,Car,523.74
+T0120,Singapore,19-01-2024,27-01-2024,8,Traveler_120,29,Male,Indian,Guesthouse,1053.41,Car,1254.19
+T0121,Dubai,17-04-2019,27-04-2019,10,Traveler_121,48,Female,Canadian,Hotel,367.44,Train,1297.2
+T0122,Singapore,05-06-2022,08-06-2022,3,Traveler_122,53,Female,British,Airbnb,1119.49,Bus,584.45
+T0123,Dubai,20-03-2019,02-04-2019,13,Traveler_123,55,Female,Canadian,Hostel,995.81,Cruise,1332.14
+T0124,Rome,06-04-2025,10-04-2025,4,Traveler_124,38,Other,Japanese,Resort,1827.84,Car,991.4
+T0125,New York,31-05-2021,10-06-2021,10,Traveler_125,26,Male,American,Hotel,284.66,Cruise,246.71
+T0126,Bangkok,13-09-2022,25-09-2022,12,Traveler_126,41,Other,Thai,Hostel,1782.29,Plane,1258.85
+T0127,Toronto,28-09-2025,06-10-2025,8,Traveler_127,44,Female,American,Hostel,942.43,Train,1290.4
+T0128,New York,26-03-2025,03-04-2025,8,Traveler_128,61,Female,Thai,Hotel,856.47,Train,1453.9
+T0129,Bangkok,13-03-2025,26-03-2025,13,Traveler_129,23,Other,Japanese,Guesthouse,1945.08,Plane,1190.85
+T0130,London,09-10-2018,24-10-2018,15,Traveler_130,26,Other,Japanese,Guesthouse,493.6,Train,1228.93
+T0131,London,12-01-2018,19-01-2018,7,Traveler_131,39,Male,Singaporean,Hostel,1976.3,Cruise,413.45
+T0132,Tokyo,24-06-2019,27-06-2019,3,Traveler_132,25,Other,American,Airbnb,1600.97,Train,903.84
+T0133,Paris,04-06-2019,18-06-2019,14,Traveler_133,29,Female,American,Resort,1099.56,Plane,740.56
+T0134,Sydney,26-01-2023,06-02-2023,11,Traveler_134,50,Other,British,Hostel,1896.29,Plane,1104.5
+T0135,Rome,07-09-2018,17-09-2018,10,Traveler_135,37,Female,American,Resort,909.92,Plane,760.89
+T0136,Bangkok,27-10-2024,01-11-2024,5,Traveler_136,22,Male,Canadian,Hotel,339.76,Cruise,967.96
+T0137,Rome,12-09-2024,23-09-2024,11,Traveler_137,63,Female,French,Airbnb,962.06,Cruise,673.79
+T0138,New York,30-05-2020,08-06-2020,9,Traveler_138,59,Other,Thai,Resort,1787.37,Bus,541.45
+T0139,Bangkok,04-07-2021,13-07-2021,9,Traveler_139,43,Female,British,Airbnb,1363.7,Car,1432.71
+T0140,Bangkok,17-01-2019,26-01-2019,9,Traveler_140,22,Male,British,Hotel,1514.72,Car,1227.07
+T0141,Rome,19-04-2024,27-04-2024,8,Traveler_141,21,Other,Thai,Hotel,880.54,Bus,1308.73
+T0142,Paris,11-12-2021,15-12-2021,4,Traveler_142,36,Other,Australian,Guesthouse,1064.08,Train,1002.27
+T0143,London,14-02-2022,18-02-2022,4,Traveler_143,24,Female,Thai,Airbnb,1190.79,Bus,1275.47
+T0144,Toronto,18-04-2018,30-04-2018,12,Traveler_144,57,Other,Thai,Airbnb,155.01,Car,1068.91
+T0145,Dubai,14-01-2020,19-01-2020,5,Traveler_145,39,Female,American,Guesthouse,1348.95,Plane,255.72
+T0146,Paris,31-05-2020,09-06-2020,9,Traveler_146,23,Other,Thai,Resort,961.93,Train,586.58
+T0147,Sydney,04-08-2018,09-08-2018,5,Traveler_147,54,Other,British,Hostel,1533.43,Plane,1027.25
+T0148,Dubai,13-06-2023,25-06-2023,12,Traveler_148,46,Other,French,Resort,886.95,Train,1144.67
+T0149,New York,06-03-2021,19-03-2021,13,Traveler_149,40,Female,British,Guesthouse,1024.6,Car,115.86
+T0150,Singapore,17-04-2020,24-04-2020,7,Traveler_150,56,Male,American,Hostel,1557.96,Car,469.7
+T0151,New York,21-12-2019,26-12-2019,5,Traveler_151,18,Female,French,Resort,1111.91,Train,775.38
+T0152,Sydney,22-11-2022,25-11-2022,3,Traveler_152,22,Female,American,Resort,1850.21,Car,884.85
+T0153,Toronto,31-03-2021,04-04-2021,4,Traveler_153,43,Other,French,Resort,139.63,Car,299.22
+T0154,Toronto,27-12-2018,05-01-2019,9,Traveler_154,47,Other,Canadian,Hotel,562.3,Cruise,630.65
+T0155,New York,26-06-2020,04-07-2020,8,Traveler_155,43,Female,Canadian,Hostel,245.12,Plane,819.38
+T0156,London,25-08-2020,29-08-2020,4,Traveler_156,40,Female,Indian,Hostel,586.34,Train,923.48
+T0157,New York,16-03-2023,31-03-2023,15,Traveler_157,29,Other,German,Guesthouse,1543.77,Bus,1037.64
+T0158,Toronto,16-08-2021,29-08-2021,13,Traveler_158,59,Other,Singaporean,Airbnb,386.82,Plane,729.94
+T0159,Dubai,12-12-2021,23-12-2021,11,Traveler_159,35,Other,American,Hotel,689.77,Bus,104.53
+T0160,Sydney,24-11-2024,06-12-2024,12,Traveler_160,36,Male,British,Guesthouse,830.52,Cruise,853.76
+T0161,Paris,09-08-2021,21-08-2021,12,Traveler_161,46,Other,Japanese,Resort,1052.6,Plane,703.26
+T0162,Sydney,31-03-2025,05-04-2025,5,Traveler_162,63,Male,Thai,Hotel,570.71,Bus,1486.93
+T0163,Rome,30-01-2022,07-02-2022,8,Traveler_163,51,Other,Indian,Airbnb,836.09,Car,1034.4
+T0164,Paris,27-09-2018,05-10-2018,8,Traveler_164,58,Other,Canadian,Hotel,1160.13,Bus,462.01
+T0165,Toronto,14-07-2024,27-07-2024,13,Traveler_165,27,Female,British,Hostel,1841.82,Car,1453.16
+T0166,Singapore,22-06-2021,03-07-2021,11,Traveler_166,26,Other,British,Resort,1322.64,Car,1229.12
+T0167,Rome,14-09-2023,22-09-2023,8,Traveler_167,23,Other,French,Hotel,788.94,Train,1429.2
+T0168,Sydney,18-07-2019,23-07-2019,5,Traveler_168,49,Male,Japanese,Hotel,662,Plane,786.15
+T0169,Rome,04-06-2025,12-06-2025,8,Traveler_169,65,Other,American,Guesthouse,348.99,Bus,273.67
+T0170,Tokyo,28-11-2022,01-12-2022,3,Traveler_170,62,Other,Indian,Resort,792.17,Train,1455.9
+T0171,Toronto,16-08-2020,27-08-2020,11,Traveler_171,36,Other,German,Hostel,687.99,Bus,1360.76
+T0172,London,10-12-2022,20-12-2022,10,Traveler_172,41,Other,Singaporean,Airbnb,1578.44,Cruise,814.82
+T0173,Tokyo,21-10-2020,24-10-2020,3,Traveler_173,30,Other,Indian,Resort,1760.82,Cruise,1404.73
+T0174,Rome,19-10-2019,26-10-2019,7,Traveler_174,25,Female,British,Resort,1820.08,Train,1255.02
+T0175,New York,20-04-2018,29-04-2018,9,Traveler_175,32,Female,Canadian,Hotel,853.26,Car,391.88
+T0176,New York,29-07-2021,02-08-2021,4,Traveler_176,41,Male,American,Airbnb,1603.62,Train,105.54
+T0177,Bangkok,12-01-2023,24-01-2023,12,Traveler_177,62,Male,German,Hotel,1821.13,Plane,421.09
+T0178,Tokyo,02-12-2023,11-12-2023,9,Traveler_178,53,Other,Singaporean,Hotel,1574.73,Train,486.67
+T0179,Paris,16-02-2023,20-02-2023,4,Traveler_179,33,Female,Singaporean,Hotel,1689.71,Bus,915.27
+T0180,Paris,17-09-2020,01-10-2020,14,Traveler_180,58,Other,Singaporean,Hostel,653.42,Plane,941.47
+T0181,London,14-06-2025,27-06-2025,13,Traveler_181,54,Female,Indian,Hotel,1094.62,Car,148.14
+T0182,Rome,19-03-2024,22-03-2024,3,Traveler_182,52,Other,Thai,Resort,1759.33,Plane,971.72
+T0183,Sydney,02-01-2022,17-01-2022,15,Traveler_183,34,Other,American,Hotel,755.12,Plane,1168.68
+T0184,Sydney,15-02-2024,23-02-2024,8,Traveler_184,26,Male,Canadian,Hostel,1677.73,Bus,1472.19
+T0185,Bangkok,16-09-2018,30-09-2018,14,Traveler_185,58,Male,Indian,Resort,170.27,Train,113.52
+T0186,London,13-10-2023,22-10-2023,9,Traveler_186,20,Female,Australian,Guesthouse,999.46,Plane,1142.27
+T0187,London,09-05-2025,17-05-2025,8,Traveler_187,36,Female,American,Airbnb,336.5,Car,683.58
+T0188,Singapore,20-10-2021,25-10-2021,5,Traveler_188,65,Female,French,Resort,1414.93,Car,1390.25
+T0189,Rome,20-11-2018,29-11-2018,9,Traveler_189,35,Male,French,Guesthouse,1990.69,Train,840.94
+T0190,Sydney,31-05-2025,07-06-2025,7,Traveler_190,24,Male,Canadian,Airbnb,947.24,Bus,291.63
+T0191,Bangkok,15-12-2021,27-12-2021,12,Traveler_191,40,Female,American,Resort,621.66,Plane,158.81
+T0192,Singapore,08-05-2018,13-05-2018,5,Traveler_192,41,Other,Indian,Guesthouse,1388.37,Bus,100.46
+T0193,New York,23-01-2022,01-02-2022,9,Traveler_193,33,Other,Canadian,Guesthouse,161.53,Train,1034.64
+T0194,Sydney,08-06-2024,13-06-2024,5,Traveler_194,41,Female,British,Guesthouse,797.2,Car,991.86
+T0195,London,07-08-2023,18-08-2023,11,Traveler_195,25,Male,Indian,Resort,1835.73,Plane,429.58
+T0196,Dubai,11-11-2024,18-11-2024,7,Traveler_196,63,Female,Japanese,Resort,480.34,Train,1286.6
+T0197,Bangkok,26-12-2018,10-01-2019,15,Traveler_197,29,Other,German,Airbnb,1368.9,Plane,847.5
+T0198,Dubai,20-01-2022,31-01-2022,11,Traveler_198,37,Male,Indian,Hostel,330.59,Train,1198.5
+T0199,London,19-03-2024,31-03-2024,12,Traveler_199,49,Male,Canadian,Airbnb,988.07,Cruise,238.17
+T0200,New York,15-05-2023,26-05-2023,11,Traveler_200,22,Female,French,Resort,1561.41,Cruise,156.94
+T0201,Sydney,24-03-2023,06-04-2023,13,Traveler_201,59,Male,German,Guesthouse,754.58,Cruise,977.7
+T0202,Tokyo,15-08-2018,19-08-2018,4,Traveler_202,26,Female,Thai,Guesthouse,390.73,Train,284.85
+T0203,London,20-11-2018,27-11-2018,7,Traveler_203,40,Other,Australian,Hostel,1306.61,Cruise,447.95
+T0204,Dubai,21-08-2023,03-09-2023,13,Traveler_204,57,Other,British,Hostel,1224.44,Cruise,273.58
+T0205,Toronto,27-04-2024,30-04-2024,3,Traveler_205,64,Other,Canadian,Hotel,254.32,Cruise,433.75
+T0206,London,02-03-2025,05-03-2025,3,Traveler_206,54,Female,Singaporean,Resort,1789.09,Cruise,470.02
+T0207,Dubai,03-05-2021,13-05-2021,10,Traveler_207,48,Male,French,Hotel,1408.37,Train,687.43
+T0208,Bangkok,20-10-2024,25-10-2024,5,Traveler_208,47,Male,Canadian,Airbnb,1736.82,Car,1114.59
+T0209,Sydney,11-10-2023,22-10-2023,11,Traveler_209,43,Male,Canadian,Hotel,706.32,Bus,227.66
+T0210,Bangkok,27-07-2018,03-08-2018,7,Traveler_210,33,Male,British,Resort,1741.91,Bus,409.99
+T0211,Tokyo,17-02-2020,03-03-2020,15,Traveler_211,38,Other,Canadian,Hostel,1046.7,Cruise,726.88
+T0212,Dubai,30-05-2022,10-06-2022,11,Traveler_212,49,Male,British,Resort,1936.7,Train,895.85
+T0213,Paris,13-09-2024,26-09-2024,13,Traveler_213,21,Female,German,Resort,642.92,Plane,1278.4
+T0214,Singapore,10-07-2022,18-07-2022,8,Traveler_214,26,Female,Canadian,Hotel,861.11,Cruise,864.63
+T0215,Sydney,02-05-2022,13-05-2022,11,Traveler_215,53,Female,British,Resort,1552.37,Car,1246.7
+T0216,Toronto,12-06-2019,16-06-2019,4,Traveler_216,61,Other,British,Resort,809.08,Car,858.86
+T0217,Sydney,17-09-2023,26-09-2023,9,Traveler_217,27,Male,Singaporean,Guesthouse,176.48,Plane,248.7
+T0218,Sydney,03-09-2019,15-09-2019,12,Traveler_218,48,Other,German,Guesthouse,365.58,Cruise,511.87
+T0219,Singapore,28-08-2024,05-09-2024,8,Traveler_219,57,Other,Australian,Guesthouse,1673.75,Cruise,760.28
+T0220,Toronto,17-02-2022,25-02-2022,8,Traveler_220,37,Female,American,Hotel,1961.81,Cruise,496.13
+T0221,Paris,09-05-2025,24-05-2025,15,Traveler_221,56,Female,Australian,Guesthouse,1197.51,Plane,896.11
+T0222,Tokyo,07-04-2022,12-04-2022,5,Traveler_222,51,Other,Singaporean,Hostel,159.98,Plane,326.64
+T0223,Bangkok,19-08-2022,02-09-2022,14,Traveler_223,38,Female,Indian,Hostel,879.72,Cruise,1384.76
+T0224,Paris,29-04-2020,10-05-2020,11,Traveler_224,63,Male,Thai,Airbnb,1996.43,Bus,811.94
+T0225,Sydney,03-11-2021,14-11-2021,11,Traveler_225,29,Female,Thai,Airbnb,1384.15,Car,934.61
+T0226,London,07-05-2021,13-05-2021,6,Traveler_226,33,Female,Thai,Airbnb,1565.23,Train,1050.85
+T0227,Bangkok,14-04-2024,29-04-2024,15,Traveler_227,38,Female,Canadian,Airbnb,646.8,Cruise,1031.1
+T0228,Singapore,04-04-2021,07-04-2021,3,Traveler_228,43,Female,Indian,Airbnb,1915.1,Plane,552.23
+T0229,Bangkok,26-05-2020,01-06-2020,6,Traveler_229,59,Female,German,Guesthouse,615.15,Cruise,1059.45
+T0230,Tokyo,07-09-2020,13-09-2020,6,Traveler_230,24,Other,Singaporean,Hotel,1372.68,Cruise,377.22
+T0231,London,14-09-2021,28-09-2021,14,Traveler_231,21,Male,French,Resort,291.04,Train,57.51
+T0232,Rome,10-05-2023,23-05-2023,13,Traveler_232,28,Female,German,Hostel,1536.23,Car,515.69
+T0233,Paris,09-08-2020,20-08-2020,11,Traveler_233,23,Other,Singaporean,Hotel,1835.14,Train,655.93
+T0234,Tokyo,03-02-2020,17-02-2020,14,Traveler_234,20,Female,German,Airbnb,1765.81,Plane,482.67
+T0235,Toronto,05-02-2023,18-02-2023,13,Traveler_235,24,Female,Australian,Guesthouse,1096.21,Train,1284.04
+T0236,Bangkok,16-09-2021,21-09-2021,5,Traveler_236,35,Male,British,Resort,1331.74,Train,70.42
+T0237,Sydney,20-12-2019,01-01-2020,12,Traveler_237,36,Other,Japanese,Resort,1671.28,Cruise,525.49
+T0238,Singapore,30-07-2019,09-08-2019,10,Traveler_238,60,Male,Indian,Airbnb,1878.07,Plane,428.14
+T0239,London,21-05-2021,02-06-2021,12,Traveler_239,46,Female,Canadian,Guesthouse,121.73,Car,1054.51
+T0240,Paris,10-06-2021,15-06-2021,5,Traveler_240,60,Male,German,Resort,1403.54,Car,1050.92
+T0241,Dubai,16-06-2020,21-06-2020,5,Traveler_241,41,Other,Japanese,Resort,391.05,Cruise,591.76
+T0242,Rome,10-10-2020,23-10-2020,13,Traveler_242,48,Other,Japanese,Guesthouse,1758.96,Plane,811.98
+T0243,Rome,29-04-2024,03-05-2024,4,Traveler_243,63,Female,British,Hotel,1674.67,Cruise,343.13
+T0244,Rome,02-11-2023,12-11-2023,10,Traveler_244,27,Male,Canadian,Hotel,1392.56,Cruise,758.8
+T0245,Rome,25-06-2019,06-07-2019,11,Traveler_245,46,Male,German,Resort,967.92,Plane,860.26
+T0246,Dubai,08-11-2020,11-11-2020,3,Traveler_246,64,Male,French,Hostel,1198.79,Plane,664.36
+T0247,New York,18-04-2023,21-04-2023,3,Traveler_247,52,Male,British,Airbnb,876.85,Train,1160.45
+T0248,Singapore,27-03-2022,05-04-2022,9,Traveler_248,41,Female,German,Hotel,1397.19,Cruise,242.84
+T0249,Sydney,29-05-2022,09-06-2022,11,Traveler_249,25,Male,Thai,Hostel,1482.93,Train,1260.49
+T0250,Paris,04-10-2022,15-10-2022,11,Traveler_250,37,Female,Thai,Resort,1664.38,Train,717.91
+T0251,Tokyo,12-05-2018,27-05-2018,15,Traveler_251,35,Male,British,Resort,1268.35,Plane,398.97
+T0252,New York,03-01-2023,15-01-2023,12,Traveler_252,24,Other,American,Hotel,564.99,Plane,633.28
+T0253,London,28-07-2019,08-08-2019,11,Traveler_253,52,Male,American,Airbnb,544.91,Cruise,512.41
+T0254,Toronto,21-05-2021,26-05-2021,5,Traveler_254,61,Female,Japanese,Guesthouse,519.98,Car,448.97
+T0255,Rome,08-01-2025,21-01-2025,13,Traveler_255,55,Other,Indian,Resort,1156.12,Plane,1459.82
+T0256,Singapore,31-07-2022,05-08-2022,5,Traveler_256,51,Female,French,Airbnb,815.27,Cruise,736.6
+T0257,London,12-03-2023,15-03-2023,3,Traveler_257,37,Other,Indian,Guesthouse,884.09,Bus,858.07
+T0258,Tokyo,12-04-2020,20-04-2020,8,Traveler_258,42,Male,Australian,Hotel,1852.23,Car,184.07
+T0259,London,22-07-2025,03-08-2025,12,Traveler_259,21,Female,French,Guesthouse,175.14,Plane,322.84
+T0260,Toronto,07-06-2020,17-06-2020,10,Traveler_260,64,Other,Thai,Hostel,1752,Car,489.62
+T0261,Paris,16-05-2023,22-05-2023,6,Traveler_261,31,Male,British,Guesthouse,1437.16,Bus,1376.93
+T0262,Rome,25-03-2023,05-04-2023,11,Traveler_262,38,Female,French,Airbnb,686,Car,793.58
+T0263,Bangkok,04-08-2021,10-08-2021,6,Traveler_263,47,Male,German,Airbnb,694.55,Plane,865.66
+T0264,London,04-12-2020,15-12-2020,11,Traveler_264,65,Male,American,Guesthouse,1200.37,Bus,478.03
+T0265,London,22-05-2024,28-05-2024,6,Traveler_265,39,Male,French,Resort,1146.22,Car,423.12
+T0266,Bangkok,03-03-2023,08-03-2023,5,Traveler_266,64,Other,German,Airbnb,421.6,Cruise,758.06
+T0267,Rome,19-05-2018,23-05-2018,4,Traveler_267,59,Male,Thai,Hotel,1552.24,Bus,249.36
+T0268,London,07-02-2018,13-02-2018,6,Traveler_268,22,Other,Indian,Guesthouse,966.42,Plane,945.86
+T0269,Toronto,06-03-2018,09-03-2018,3,Traveler_269,48,Other,German,Guesthouse,1148.12,Plane,74.25
+T0270,Dubai,20-08-2023,03-09-2023,14,Traveler_270,52,Female,American,Resort,1631.72,Train,205.17
+T0271,New York,26-02-2020,09-03-2020,12,Traveler_271,51,Male,Japanese,Guesthouse,579.59,Car,437.62
+T0272,Singapore,24-02-2023,08-03-2023,12,Traveler_272,23,Female,French,Hostel,1981.44,Train,484.96
+T0273,New York,18-01-2019,27-01-2019,9,Traveler_273,59,Other,American,Resort,816.62,Bus,131.37
+T0274,Paris,10-08-2023,19-08-2023,9,Traveler_274,62,Male,British,Airbnb,1175.13,Plane,1347.45
+T0275,Paris,02-05-2023,09-05-2023,7,Traveler_275,32,Male,Singaporean,Hotel,1855.9,Car,1354
+T0276,Toronto,12-07-2021,15-07-2021,3,Traveler_276,60,Male,Indian,Hostel,1215.37,Bus,1396.87
+T0277,Dubai,10-05-2024,19-05-2024,9,Traveler_277,28,Other,Japanese,Guesthouse,730.29,Train,1196.22
+T0278,New York,08-08-2018,12-08-2018,4,Traveler_278,50,Other,Canadian,Resort,541.07,Plane,543.86
+T0279,Toronto,02-05-2018,15-05-2018,13,Traveler_279,56,Female,Canadian,Airbnb,1588.74,Bus,761.38
+T0280,Sydney,31-01-2020,13-02-2020,13,Traveler_280,53,Female,French,Guesthouse,1355.28,Plane,1169.64
+T0281,Dubai,03-12-2018,10-12-2018,7,Traveler_281,33,Other,British,Hostel,822,Train,1122.5
+T0282,Sydney,22-01-2018,29-01-2018,7,Traveler_282,41,Male,British,Resort,783.84,Car,198.24
+T0283,New York,31-03-2024,11-04-2024,11,Traveler_283,29,Female,German,Guesthouse,875.28,Plane,179.95
+T0284,Rome,21-08-2021,30-08-2021,9,Traveler_284,23,Other,Singaporean,Hotel,654.51,Bus,1179.8
+T0285,Rome,26-11-2019,09-12-2019,13,Traveler_285,33,Other,Thai,Resort,422.05,Car,486.64
+T0286,Bangkok,16-11-2022,23-11-2022,7,Traveler_286,27,Male,Indian,Resort,669.53,Plane,573.63
+T0287,London,29-08-2024,10-09-2024,12,Traveler_287,64,Other,German,Hostel,969.94,Train,491.75
+T0288,Singapore,11-09-2021,21-09-2021,10,Traveler_288,39,Other,French,Airbnb,918.17,Cruise,247.38
+T0289,Sydney,17-05-2023,25-05-2023,8,Traveler_289,56,Other,Japanese,Hostel,1932.69,Car,472.6
+T0290,Bangkok,21-03-2022,28-03-2022,7,Traveler_290,54,Male,Canadian,Resort,793.53,Cruise,339.71
+T0291,Rome,21-04-2018,05-05-2018,14,Traveler_291,29,Other,Thai,Resort,1891.65,Train,685.76
+T0292,Dubai,19-07-2025,29-07-2025,10,Traveler_292,62,Male,French,Hostel,1303.34,Train,416.39
+T0293,Tokyo,30-10-2018,09-11-2018,10,Traveler_293,63,Female,French,Guesthouse,1010.55,Bus,824.83
+T0294,Singapore,13-11-2025,28-11-2025,15,Traveler_294,52,Male,Canadian,Guesthouse,1228.26,Plane,208.59
+T0295,London,13-11-2019,26-11-2019,13,Traveler_295,60,Other,Canadian,Guesthouse,184.16,Bus,1451.88
+T0296,Sydney,08-02-2019,15-02-2019,7,Traveler_296,45,Male,American,Hostel,1070.28,Cruise,859.09
+T0297,Toronto,22-05-2022,01-06-2022,10,Traveler_297,32,Female,Canadian,Guesthouse,1411.83,Train,550.2
+T0298,Paris,31-08-2022,04-09-2022,4,Traveler_298,48,Male,Australian,Hotel,1679.5,Train,555.08
+T0299,Sydney,02-06-2023,10-06-2023,8,Traveler_299,47,Male,Thai,Resort,285.48,Bus,512.42
+T0300,Dubai,03-04-2018,11-04-2018,8,Traveler_300,20,Other,British,Hotel,1386.56,Train,1398.39
+T0301,London,18-10-2019,26-10-2019,8,Traveler_301,51,Male,Thai,Guesthouse,910.1,Bus,386.19
+T0302,Singapore,08-03-2025,21-03-2025,13,Traveler_302,58,Male,Indian,Resort,851.61,Cruise,1330.49
+T0303,Bangkok,19-01-2018,02-02-2018,14,Traveler_303,55,Female,French,Hostel,490.99,Plane,887.15
+T0304,Rome,18-03-2020,28-03-2020,10,Traveler_304,29,Female,Canadian,Hotel,598.47,Bus,815.19
+T0305,Sydney,27-05-2022,08-06-2022,12,Traveler_305,56,Female,Singaporean,Hotel,761.06,Bus,945.18
+T0306,Dubai,15-07-2025,20-07-2025,5,Traveler_306,57,Other,British,Airbnb,323.94,Car,219.58
+T0307,Sydney,11-05-2022,20-05-2022,9,Traveler_307,62,Male,Thai,Guesthouse,361.95,Bus,663.41
+T0308,Bangkok,22-03-2024,27-03-2024,5,Traveler_308,58,Other,Indian,Resort,648.79,Train,506.14
+T0309,Bangkok,09-02-2018,19-02-2018,10,Traveler_309,57,Male,Canadian,Hostel,470.74,Bus,1447.55
+T0310,Rome,05-09-2025,15-09-2025,10,Traveler_310,59,Female,French,Resort,1449.27,Bus,758.61
+T0311,New York,11-04-2021,14-04-2021,3,Traveler_311,54,Male,Japanese,Airbnb,527.2,Car,293.9
+T0312,Bangkok,01-03-2024,12-03-2024,11,Traveler_312,54,Other,German,Hotel,1188.16,Car,1173.91
+T0313,Sydney,16-02-2024,22-02-2024,6,Traveler_313,52,Male,German,Resort,294.59,Train,481.68
+T0314,Paris,23-12-2018,02-01-2019,10,Traveler_314,46,Female,Canadian,Hotel,1573.7,Train,354.32
+T0315,Toronto,04-02-2025,13-02-2025,9,Traveler_315,62,Female,Singaporean,Hostel,1270.69,Train,1229.62
+T0316,Paris,25-02-2021,09-03-2021,12,Traveler_316,54,Female,Thai,Guesthouse,419.92,Car,469.53
+T0317,Dubai,10-07-2019,25-07-2019,15,Traveler_317,50,Other,British,Resort,1845.66,Car,1307.22
+T0318,Tokyo,23-08-2019,06-09-2019,14,Traveler_318,62,Male,Japanese,Airbnb,1674.12,Bus,759.72
+T0319,Toronto,17-03-2022,27-03-2022,10,Traveler_319,58,Female,French,Hotel,1303.89,Plane,634.13
+T0320,Dubai,23-06-2023,01-07-2023,8,Traveler_320,62,Female,German,Guesthouse,104.7,Plane,1109.85
+T0321,Bangkok,17-09-2018,02-10-2018,15,Traveler_321,58,Other,Canadian,Guesthouse,855.66,Bus,1246.03
+T0322,Bangkok,15-10-2021,26-10-2021,11,Traveler_322,35,Female,Australian,Guesthouse,348.13,Bus,1193.04
+T0323,Paris,08-03-2018,12-03-2018,4,Traveler_323,20,Male,German,Hostel,938.44,Plane,1488.17
+T0324,Singapore,16-04-2025,23-04-2025,7,Traveler_324,30,Other,Indian,Hostel,1761.4,Car,185.34
+T0325,Sydney,14-06-2025,27-06-2025,13,Traveler_325,34,Male,Canadian,Hostel,198.4,Car,1102.68
+T0326,London,22-11-2025,26-11-2025,4,Traveler_326,45,Other,British,Hotel,505.5,Plane,242.41
+T0327,London,08-02-2018,11-02-2018,3,Traveler_327,51,Other,German,Airbnb,1652.51,Bus,1056.34
+T0328,Bangkok,01-01-2019,15-01-2019,14,Traveler_328,22,Male,French,Hotel,296.08,Car,1327.43
+T0329,Tokyo,08-10-2018,19-10-2018,11,Traveler_329,42,Male,Indian,Guesthouse,116.1,Train,688.14
+T0330,London,14-08-2022,26-08-2022,12,Traveler_330,58,Other,Indian,Resort,1733.93,Plane,1350.06
+T0331,Tokyo,10-12-2021,19-12-2021,9,Traveler_331,25,Other,French,Airbnb,1603.05,Train,451.6
+T0332,New York,23-09-2024,07-10-2024,14,Traveler_332,33,Other,Singaporean,Guesthouse,641.35,Plane,1279.44
+T0333,Dubai,19-09-2023,25-09-2023,6,Traveler_333,31,Other,Singaporean,Resort,661.53,Plane,1186.51
+T0334,London,14-09-2020,24-09-2020,10,Traveler_334,49,Female,British,Guesthouse,234.92,Plane,1480.98
+T0335,Sydney,20-09-2022,28-09-2022,8,Traveler_335,26,Female,Singaporean,Guesthouse,1397.59,Bus,1433.96
+T0336,New York,26-02-2018,05-03-2018,7,Traveler_336,19,Other,British,Hostel,175.67,Plane,1425.59
+T0337,Singapore,29-08-2022,07-09-2022,9,Traveler_337,50,Female,Thai,Resort,256.61,Cruise,829.6
+T0338,Tokyo,20-11-2018,01-12-2018,11,Traveler_338,35,Male,Australian,Hostel,1951.2,Train,827.77
+T0339,Singapore,24-06-2021,08-07-2021,14,Traveler_339,55,Other,British,Resort,1486.92,Train,133.96
+T0340,New York,12-11-2024,24-11-2024,12,Traveler_340,45,Male,German,Hotel,687.65,Train,223.19
+T0341,Tokyo,27-07-2023,04-08-2023,8,Traveler_341,62,Male,Indian,Guesthouse,1082.72,Car,292.1
+T0342,Tokyo,01-05-2018,09-05-2018,8,Traveler_342,65,Female,British,Resort,616.76,Plane,431.28
+T0343,Toronto,08-02-2023,19-02-2023,11,Traveler_343,58,Male,German,Airbnb,205.33,Cruise,291.98
+T0344,Tokyo,24-07-2025,07-08-2025,14,Traveler_344,34,Male,Singaporean,Hotel,533.97,Cruise,53.72
+T0345,Paris,30-01-2022,08-02-2022,9,Traveler_345,33,Male,German,Hostel,440.03,Plane,851.65
+T0346,Singapore,01-09-2022,15-09-2022,14,Traveler_346,32,Female,Japanese,Airbnb,615.39,Plane,878.73
+T0347,New York,05-01-2020,11-01-2020,6,Traveler_347,50,Other,American,Guesthouse,1964.69,Bus,149.94
+T0348,Bangkok,20-12-2018,31-12-2018,11,Traveler_348,36,Female,Canadian,Resort,115.14,Train,472.81
+T0349,Dubai,16-03-2023,24-03-2023,8,Traveler_349,65,Other,Japanese,Guesthouse,1946.53,Train,1112.07
+T0350,Rome,07-08-2022,10-08-2022,3,Traveler_350,33,Male,American,Hostel,1128.94,Plane,1428.94
+T0351,Paris,02-03-2019,08-03-2019,6,Traveler_351,60,Female,Australian,Guesthouse,1967.92,Bus,763.44
+T0352,Paris,17-01-2019,20-01-2019,3,Traveler_352,27,Other,Australian,Hostel,1804.85,Cruise,648.93
+T0353,Sydney,06-07-2024,10-07-2024,4,Traveler_353,47,Other,British,Guesthouse,353.68,Bus,158.5
+T0354,Toronto,27-08-2020,03-09-2020,7,Traveler_354,21,Female,Indian,Airbnb,1716.74,Bus,1066.05
+T0355,Sydney,14-08-2020,18-08-2020,4,Traveler_355,38,Female,Australian,Hostel,358.61,Cruise,208.01
+T0356,New York,10-07-2021,19-07-2021,9,Traveler_356,28,Female,German,Hotel,1118.26,Train,705.28
+T0357,Bangkok,08-10-2019,23-10-2019,15,Traveler_357,34,Male,British,Airbnb,1670.13,Cruise,108.48
+T0358,Sydney,28-12-2021,06-01-2022,9,Traveler_358,27,Male,Japanese,Guesthouse,193.01,Car,427.24
+T0359,Tokyo,27-03-2024,10-04-2024,14,Traveler_359,19,Female,German,Guesthouse,574.72,Bus,197.77
+T0360,Tokyo,29-06-2020,04-07-2020,5,Traveler_360,25,Male,American,Hostel,1664.98,Car,1045.11
+T0361,New York,04-11-2018,07-11-2018,3,Traveler_361,55,Other,Australian,Hotel,475.73,Bus,1223.48
+T0362,New York,04-03-2023,07-03-2023,3,Traveler_362,39,Male,American,Hostel,1855.85,Bus,1241.44
+T0363,Singapore,30-08-2025,08-09-2025,9,Traveler_363,49,Male,French,Hostel,772.49,Train,448.72
+T0364,Bangkok,11-12-2024,23-12-2024,12,Traveler_364,27,Male,Singaporean,Hostel,1329.83,Bus,647.39
+T0365,Rome,19-02-2021,28-02-2021,9,Traveler_365,48,Male,British,Hostel,896.55,Cruise,411.26
+T0366,Rome,19-05-2023,30-05-2023,11,Traveler_366,19,Female,Canadian,Resort,753.66,Cruise,778.47
+T0367,Singapore,30-07-2021,11-08-2021,12,Traveler_367,35,Male,American,Hostel,155.68,Car,134.96
+T0368,Bangkok,11-08-2020,16-08-2020,5,Traveler_368,51,Female,Singaporean,Hotel,570.93,Train,436.46
+T0369,Paris,24-12-2021,29-12-2021,5,Traveler_369,32,Other,French,Hostel,549.45,Car,1219
+T0370,Sydney,14-05-2024,26-05-2024,12,Traveler_370,55,Male,Canadian,Hostel,1169.91,Train,1263.21
+T0371,Bangkok,02-07-2023,05-07-2023,3,Traveler_371,52,Female,Indian,Hotel,206.72,Cruise,367.27
+T0372,Rome,20-11-2024,26-11-2024,6,Traveler_372,48,Male,Canadian,Hostel,747.44,Train,1382.23
+T0373,Sydney,30-07-2024,13-08-2024,14,Traveler_373,21,Male,Indian,Hostel,1571.3,Cruise,1297.97
+T0374,New York,28-07-2024,01-08-2024,4,Traveler_374,41,Other,French,Airbnb,673.35,Train,1465
+T0375,Singapore,15-12-2019,29-12-2019,14,Traveler_375,58,Female,Canadian,Guesthouse,1417.76,Cruise,1191.14
+T0376,London,30-03-2022,06-04-2022,7,Traveler_376,60,Other,Indian,Airbnb,341.96,Plane,1425.74
+T0377,Toronto,16-01-2020,28-01-2020,12,Traveler_377,43,Other,American,Airbnb,1849.97,Cruise,370.3
+T0378,Toronto,18-09-2021,02-10-2021,14,Traveler_378,24,Female,Indian,Hotel,552.19,Car,293.44
+T0379,New York,04-01-2023,07-01-2023,3,Traveler_379,63,Other,Canadian,Airbnb,498.4,Plane,558.2
+T0380,New York,30-04-2022,10-05-2022,10,Traveler_380,64,Male,American,Resort,1941.29,Bus,764.97
+T0381,Singapore,20-02-2019,02-03-2019,10,Traveler_381,40,Other,French,Guesthouse,1336.84,Train,285.85
+T0382,New York,29-07-2021,05-08-2021,7,Traveler_382,20,Female,American,Hotel,240.98,Train,1337.5
+T0383,Tokyo,17-01-2019,25-01-2019,8,Traveler_383,64,Male,Thai,Guesthouse,1972.02,Bus,1071.53
+T0384,Singapore,14-11-2022,19-11-2022,5,Traveler_384,59,Male,Singaporean,Hotel,292.39,Train,1462.88
+T0385,Singapore,22-12-2020,04-01-2021,13,Traveler_385,62,Other,Thai,Airbnb,665.06,Plane,121.97
+T0386,Toronto,12-08-2018,20-08-2018,8,Traveler_386,53,Female,Indian,Hotel,912.45,Car,1244.65
+T0387,Toronto,16-04-2018,22-04-2018,6,Traveler_387,48,Male,British,Hostel,1312.56,Plane,736.68
+T0388,New York,27-06-2023,10-07-2023,13,Traveler_388,37,Female,German,Airbnb,273.16,Cruise,611.91
+T0389,Sydney,31-12-2022,03-01-2023,3,Traveler_389,42,Female,Indian,Airbnb,935.51,Car,378.05
+T0390,Dubai,23-10-2025,05-11-2025,13,Traveler_390,54,Male,Indian,Hotel,262.84,Car,1221.86
+T0391,Singapore,07-09-2018,16-09-2018,9,Traveler_391,55,Male,Thai,Guesthouse,895.4,Cruise,1046.25
+T0392,Bangkok,09-05-2021,13-05-2021,4,Traveler_392,54,Male,German,Resort,1815.28,Plane,778.05
+T0393,Rome,27-08-2019,31-08-2019,4,Traveler_393,54,Other,Singaporean,Resort,428.47,Train,1459.64
+T0394,London,17-11-2018,30-11-2018,13,Traveler_394,26,Male,French,Resort,483.65,Train,1259.46
+T0395,Dubai,23-12-2018,01-01-2019,9,Traveler_395,38,Other,British,Guesthouse,854.97,Car,1292.11
+T0396,Rome,03-08-2024,14-08-2024,11,Traveler_396,47,Male,Singaporean,Resort,313.79,Train,264.89
+T0397,Toronto,23-04-2024,08-05-2024,15,Traveler_397,55,Male,British,Hotel,1592.92,Cruise,1326.2
+T0398,Singapore,01-06-2024,13-06-2024,12,Traveler_398,34,Female,German,Resort,171.18,Car,634.31
+T0399,Toronto,08-06-2018,17-06-2018,9,Traveler_399,56,Other,French,Airbnb,1411.98,Plane,1131.34
+T0400,Dubai,26-05-2021,02-06-2021,7,Traveler_400,41,Male,Canadian,Airbnb,1701.41,Plane,1460.12
+T0401,London,07-08-2021,14-08-2021,7,Traveler_401,26,Female,German,Resort,1249.46,Plane,322.51
+T0402,London,17-10-2023,25-10-2023,8,Traveler_402,44,Other,German,Hotel,1079.01,Train,145.14
+T0403,Rome,18-05-2024,21-05-2024,3,Traveler_403,43,Male,Thai,Hostel,466.25,Train,1263.62
+T0404,London,16-01-2022,30-01-2022,14,Traveler_404,20,Female,American,Hostel,620.56,Bus,782.43
+T0405,New York,06-03-2022,16-03-2022,10,Traveler_405,61,Male,Japanese,Guesthouse,947.6,Bus,900.98
+T0406,Sydney,22-09-2025,26-09-2025,4,Traveler_406,40,Male,Australian,Airbnb,152.16,Plane,286.22
+T0407,Toronto,07-08-2025,13-08-2025,6,Traveler_407,31,Male,Japanese,Airbnb,1338.02,Cruise,79.08
+T0408,Paris,28-09-2024,13-10-2024,15,Traveler_408,48,Male,Indian,Hotel,525.16,Cruise,1217.37
+T0409,Dubai,02-10-2022,11-10-2022,9,Traveler_409,63,Other,Australian,Airbnb,972.1,Train,726.71
+T0410,Rome,24-02-2019,27-02-2019,3,Traveler_410,57,Female,Singaporean,Guesthouse,1998.92,Car,864.11
+T0411,Toronto,04-09-2025,08-09-2025,4,Traveler_411,56,Female,Australian,Resort,221.29,Car,978.86
+T0412,Dubai,11-02-2020,16-02-2020,5,Traveler_412,34,Other,Australian,Guesthouse,1554.4,Plane,1217.87
+T0413,Toronto,20-08-2025,25-08-2025,5,Traveler_413,43,Other,Canadian,Hotel,1345.26,Car,426.17
+T0414,Singapore,16-07-2024,30-07-2024,14,Traveler_414,43,Female,American,Guesthouse,1650.43,Car,1103.5
+T0415,London,14-07-2025,22-07-2025,8,Traveler_415,61,Other,German,Guesthouse,670.37,Train,1268.93
+T0416,Rome,13-04-2023,18-04-2023,5,Traveler_416,29,Female,British,Airbnb,1477.85,Cruise,1156.23
+T0417,Tokyo,29-06-2020,07-07-2020,8,Traveler_417,61,Female,British,Hostel,1514,Car,659.69
+T0418,Sydney,19-04-2021,29-04-2021,10,Traveler_418,41,Female,Singaporean,Hotel,994.02,Cruise,891.45
+T0419,Toronto,12-08-2023,16-08-2023,4,Traveler_419,22,Female,Japanese,Resort,1106.69,Bus,128.39
+T0420,Tokyo,04-08-2022,16-08-2022,12,Traveler_420,26,Male,Canadian,Resort,372.13,Train,1179.46
+T0421,Bangkok,07-07-2021,20-07-2021,13,Traveler_421,39,Other,Indian,Hotel,108.96,Car,353.6
+T0422,Tokyo,27-12-2018,01-01-2019,5,Traveler_422,54,Male,German,Guesthouse,924.05,Bus,634.92
+T0423,Bangkok,27-12-2023,02-01-2024,6,Traveler_423,42,Male,American,Airbnb,1905.13,Car,1147.43
+T0424,Rome,10-01-2025,24-01-2025,14,Traveler_424,30,Male,American,Hostel,529.9,Car,502.53
+T0425,New York,07-06-2021,12-06-2021,5,Traveler_425,42,Other,Singaporean,Hotel,1665.3,Car,1425.27
+T0426,Bangkok,17-11-2023,25-11-2023,8,Traveler_426,64,Other,Singaporean,Resort,1787.15,Train,546.96
+T0427,Bangkok,11-07-2022,14-07-2022,3,Traveler_427,40,Male,Indian,Hostel,526.21,Train,356.23
+T0428,Paris,20-05-2019,28-05-2019,8,Traveler_428,55,Other,Indian,Hotel,812.87,Car,1168.31
+T0429,Toronto,04-06-2025,08-06-2025,4,Traveler_429,21,Other,American,Hotel,191.65,Plane,654.32
+T0430,Singapore,28-04-2023,12-05-2023,14,Traveler_430,25,Other,Australian,Hostel,490.44,Plane,486.62
+T0431,New York,25-12-2024,06-01-2025,12,Traveler_431,60,Other,Australian,Hostel,895.77,Plane,791.8
+T0432,Toronto,12-03-2019,22-03-2019,10,Traveler_432,25,Female,British,Hostel,1257.1,Car,1255.67
+T0433,London,24-04-2021,29-04-2021,5,Traveler_433,40,Other,French,Hotel,1141.46,Train,1047.9
+T0434,Bangkok,22-02-2018,07-03-2018,13,Traveler_434,39,Male,American,Hotel,1823.07,Cruise,1020.08
+T0435,Tokyo,19-02-2019,26-02-2019,7,Traveler_435,23,Other,British,Hostel,967.83,Car,432.98
+T0436,Paris,05-04-2021,13-04-2021,8,Traveler_436,24,Male,American,Airbnb,909.39,Plane,187.75
+T0437,Paris,08-09-2021,16-09-2021,8,Traveler_437,18,Male,Indian,Resort,1914.67,Car,1323.79
+T0438,New York,12-04-2019,21-04-2019,9,Traveler_438,41,Female,Indian,Resort,1928.39,Car,1261.78
+T0439,Bangkok,09-04-2019,14-04-2019,5,Traveler_439,44,Other,Indian,Hotel,1964.98,Train,200.38
+T0440,Toronto,13-01-2020,25-01-2020,12,Traveler_440,48,Other,German,Resort,1580.41,Cruise,91.78
+T0441,Tokyo,12-08-2022,22-08-2022,10,Traveler_441,48,Female,British,Hotel,220.34,Car,67.92
+T0442,Rome,06-07-2020,19-07-2020,13,Traveler_442,65,Other,Singaporean,Airbnb,1086.29,Cruise,188.1
+T0443,London,01-09-2019,12-09-2019,11,Traveler_443,48,Female,French,Guesthouse,203.68,Train,783.07
+T0444,Bangkok,07-07-2023,15-07-2023,8,Traveler_444,49,Male,British,Hostel,728.7,Car,123.01
+T0445,London,10-07-2022,16-07-2022,6,Traveler_445,53,Other,French,Hotel,972.28,Cruise,699.74
+T0446,Bangkok,31-07-2023,14-08-2023,14,Traveler_446,46,Female,British,Hotel,295.02,Bus,101.96
+T0447,Rome,10-12-2024,23-12-2024,13,Traveler_447,18,Male,Singaporean,Airbnb,1791.21,Cruise,349.93
+T0448,Bangkok,02-07-2020,12-07-2020,10,Traveler_448,39,Female,American,Airbnb,1164.29,Cruise,919.93
+T0449,Sydney,04-02-2019,19-02-2019,15,Traveler_449,63,Female,British,Hostel,104.17,Car,1253.33
+T0450,Dubai,15-11-2025,19-11-2025,4,Traveler_450,53,Other,Canadian,Hotel,1804.07,Bus,253.65
+T0451,Singapore,13-03-2020,19-03-2020,6,Traveler_451,24,Female,Singaporean,Hotel,1867.41,Bus,362.6
+T0452,London,25-08-2022,28-08-2022,3,Traveler_452,63,Female,British,Guesthouse,334.12,Bus,713.21
+T0453,Toronto,18-01-2018,29-01-2018,11,Traveler_453,50,Male,German,Hotel,1151.13,Bus,1266.28
+T0454,Bangkok,13-12-2019,27-12-2019,14,Traveler_454,50,Male,Singaporean,Hostel,296.75,Cruise,928.93
+T0455,Sydney,30-10-2024,13-11-2024,14,Traveler_455,50,Female,French,Hostel,619.83,Car,1457.21
+T0456,Bangkok,03-10-2024,17-10-2024,14,Traveler_456,26,Male,French,Guesthouse,667.93,Cruise,1298.03
+T0457,Rome,08-05-2020,20-05-2020,12,Traveler_457,58,Male,Japanese,Airbnb,1404.56,Train,1472.94
+T0458,Tokyo,19-12-2025,23-12-2025,4,Traveler_458,50,Other,Canadian,Airbnb,1168.33,Cruise,877.43
+T0459,Singapore,17-03-2021,26-03-2021,9,Traveler_459,61,Other,Thai,Hotel,1093.19,Plane,602.26
+T0460,Paris,29-12-2020,13-01-2021,15,Traveler_460,60,Male,Japanese,Hostel,1968.71,Car,262.32
+T0461,Paris,26-01-2024,29-01-2024,3,Traveler_461,62,Female,Japanese,Airbnb,1646.65,Plane,943.36
+T0462,Rome,12-05-2022,18-05-2022,6,Traveler_462,32,Other,Thai,Guesthouse,1590.18,Car,1054.76
+T0463,Paris,07-09-2025,15-09-2025,8,Traveler_463,42,Female,French,Guesthouse,202.22,Car,344.48
+T0464,Bangkok,07-08-2024,18-08-2024,11,Traveler_464,32,Other,Canadian,Guesthouse,473.29,Train,476.56
+T0465,Tokyo,13-12-2019,27-12-2019,14,Traveler_465,61,Male,Indian,Guesthouse,326.77,Plane,671.34
+T0466,Rome,20-07-2024,27-07-2024,7,Traveler_466,34,Male,Indian,Hotel,728.07,Train,107.91
+T0467,Sydney,04-06-2025,11-06-2025,7,Traveler_467,56,Male,Singaporean,Resort,1600.83,Cruise,569.22
+T0468,Sydney,03-11-2023,07-11-2023,4,Traveler_468,51,Male,Indian,Guesthouse,402.8,Cruise,828.7
+T0469,New York,10-06-2025,18-06-2025,8,Traveler_469,40,Male,Japanese,Airbnb,785.52,Train,1427.95
+T0470,Toronto,13-04-2025,16-04-2025,3,Traveler_470,51,Female,Thai,Hotel,1370.98,Bus,398.5
+T0471,Toronto,27-08-2025,04-09-2025,8,Traveler_471,57,Male,American,Resort,1840.27,Plane,609.52
+T0472,Rome,19-10-2023,03-11-2023,15,Traveler_472,64,Female,American,Airbnb,1077.19,Cruise,696.06
+T0473,Paris,05-08-2021,16-08-2021,11,Traveler_473,36,Other,Japanese,Hotel,1901.6,Train,1458.86
+T0474,Rome,13-05-2020,26-05-2020,13,Traveler_474,52,Male,British,Hostel,1743.41,Bus,1261.71
+T0475,London,02-04-2025,06-04-2025,4,Traveler_475,52,Other,French,Hostel,145.13,Car,104.94
+T0476,New York,04-04-2024,08-04-2024,4,Traveler_476,21,Male,Australian,Guesthouse,1661.08,Car,641.07
+T0477,Bangkok,19-07-2021,22-07-2021,3,Traveler_477,58,Female,French,Resort,1379.27,Cruise,58.55
+T0478,Toronto,06-07-2018,20-07-2018,14,Traveler_478,22,Other,Singaporean,Hotel,779.63,Cruise,203.9
+T0479,Dubai,28-11-2022,07-12-2022,9,Traveler_479,56,Male,Australian,Resort,1662.03,Plane,737.28
+T0480,Rome,14-02-2024,21-02-2024,7,Traveler_480,32,Male,French,Hostel,666.31,Car,1438.22
+T0481,Paris,20-05-2019,23-05-2019,3,Traveler_481,53,Other,Indian,Hotel,1188.17,Bus,828.87
+T0482,New York,17-05-2020,26-05-2020,9,Traveler_482,37,Male,Canadian,Guesthouse,370.66,Train,370.14
+T0483,Dubai,11-07-2025,26-07-2025,15,Traveler_483,30,Male,Indian,Guesthouse,1719.28,Cruise,718.83
+T0484,Rome,23-10-2020,27-10-2020,4,Traveler_484,22,Female,British,Hostel,1478.62,Bus,1429.73
+T0485,Sydney,14-02-2019,21-02-2019,7,Traveler_485,26,Other,Japanese,Guesthouse,232.64,Train,510.79
+T0486,Bangkok,11-10-2025,23-10-2025,12,Traveler_486,39,Other,Australian,Hostel,1174.55,Car,1221.16
+T0487,Singapore,05-10-2020,20-10-2020,15,Traveler_487,28,Male,Canadian,Hostel,1453.18,Bus,451.19
+T0488,Sydney,20-05-2023,30-05-2023,10,Traveler_488,26,Other,Canadian,Resort,781.61,Car,756.11
+T0489,New York,02-12-2018,09-12-2018,7,Traveler_489,29,Other,Singaporean,Hostel,1793.46,Train,431.69
+T0490,New York,09-09-2023,22-09-2023,13,Traveler_490,64,Male,American,Hotel,1644.02,Cruise,637.44
+T0491,Toronto,03-12-2020,14-12-2020,11,Traveler_491,31,Male,Thai,Guesthouse,997,Train,580.44
+T0492,London,03-07-2019,13-07-2019,10,Traveler_492,55,Other,Australian,Guesthouse,1069.78,Bus,577.61
+T0493,Paris,03-09-2025,08-09-2025,5,Traveler_493,60,Male,Singaporean,Guesthouse,366.7,Train,309.76
+T0494,Toronto,09-01-2022,12-01-2022,3,Traveler_494,60,Male,German,Hostel,1546.8,Train,141.15
+T0495,Sydney,23-10-2023,07-11-2023,15,Traveler_495,32,Male,Japanese,Airbnb,837.38,Bus,1328.25
+T0496,Paris,22-11-2025,03-12-2025,11,Traveler_496,59,Female,British,Airbnb,1686.26,Car,889.02
+T0497,Toronto,05-02-2022,17-02-2022,12,Traveler_497,29,Female,French,Hotel,1081.66,Bus,1460.38
+T0498,London,14-11-2021,24-11-2021,10,Traveler_498,51,Female,Canadian,Resort,1785.63,Plane,777.66
+T0499,Tokyo,12-11-2018,23-11-2018,11,Traveler_499,46,Male,Japanese,Airbnb,501.88,Train,278.17
+T0500,Toronto,26-08-2022,10-09-2022,15,Traveler_500,63,Male,Japanese,Airbnb,1468.49,Bus,1029.08
